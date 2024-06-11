@@ -5,9 +5,9 @@ This is mostly a place where developer logs and progress reports will be put.
 ### Features currently planned and in development:
 
 * Open missions straight from .mix archives. (Done, but still needs some polish)
-* Scan all .mix archives in the defined classic and remastered folders for mission content, and show them in the "File" menu. (Done)
+* Scan all .mix archives in the defined classic and remastered folders, and show the ones that have mission content in the "File" menu. (Done)
 * Optimise scanning of types to all use `Stream`, to speed up detection. (In progress)
-* Split `ClassicSpriteLoader` into to different classes for all file types, with an "autodetect from stream" type function on each one. (planned)
+* Split `ClassicSpriteLoader` into to different classes for all file types, with an "autodetect from stream" type function on each one. (Planned)
 * Open Tiberian Dawn (and possibly Sole Survivor) map type without ini. (Planned)
 
 ### Development logs:
