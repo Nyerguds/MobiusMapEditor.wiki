@@ -1,6 +1,6 @@
 # Progress update: 2024/06/11
 
-So, this weekend, I was planning to finish development on the mix feature, when someone reported an extremely bizarre bug related to RA triggers. They got a message saying the trigger House was illegal value "0", and would be replaced by "None".
+So, this weekend, I was planning to finish development on the "open from .mix archive" feature, when someone reported an extremely bizarre bug related to RA triggers. They got a message saying the trigger House was illegal value "0", and would be replaced by "None".
 
 This was bizarre for two reasons: first of all, value 0 isn't illegal, it's simply the first House on the list. And secondly, the invalid value turned out to be -1, which _is_ "None". So not only was the error reporting the wrong value from the trigger (the loop / persistence status, as it turned out), but it was saying the trigger house was illegal value "None", and fixing it by putting it to exactly that same value.
 
