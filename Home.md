@@ -9,6 +9,7 @@ This is mostly a place where developer logs and progress reports will be put.
 * Optimise scanning of types to all use `Stream`, to speed up detection. (In progress)
 * Split `ClassicSpriteLoader` into to different classes for all file types, with an "autodetect from stream" type function on each one. (Planned)
 * Open Tiberian Dawn (and possibly Sole Survivor) map type without ini. (Planned)
+* Finish classic fonts support for map indications. This is already implemented for celltriggers, but still needs to be done techno triggers and waypoints. Confirmed that the tiny 3-point font is available in C&C95, DOS C&C and RA files, so ti can be used for techno triggers.
 
 ### Development logs:
 
