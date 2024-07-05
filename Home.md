@@ -6,10 +6,10 @@ This is mostly a place where developer logs and progress reports will be put.
 
 * Open missions straight from .mix archives. (Done, but still needs some polish)
 * Scan all .mix archives in the defined classic and remastered folders, and show the ones that have mission content in the "File" menu. (Done)
-* Optimise scanning of types to all use `Stream`, to speed up detection. (In progress)
+* Optimise file type detection scanning of files inside mix files to all use `Stream`, to speed up the detection. (In progress)
 * Split `ClassicSpriteLoader` into to different classes for all file types, with an "autodetect from stream" type function on each one. (Planned)
-* Open Tiberian Dawn (and possibly Sole Survivor) map type without ini. (Planned)
-* Finish classic fonts support for map indications. (Partially done; already implemented for celltriggers, still needs to be done techno triggers and waypoints. Confirmed that the tiny 3-point font is available in C&C95, DOS C&C and RA files, so it can be used for techno triggers.)
+* Allow opening Tiberian Dawn (and possibly Sole Survivor) raw terrain maps without accompanying ini file. (Planned)
+* Finish classic fonts support for map indications. (Partially done; already implemented for celltriggers, waypoints and rebuild priorities, still needs to be done techno triggers. Confirmed that the tiny 3-point font is available in C&C95, DOS C&C and RA files, so it can be used for techno triggers.)
 
 ### Development logs:
 
