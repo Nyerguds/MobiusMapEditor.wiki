@@ -1,4 +1,4 @@
-Progress update for 20240712:
+# Progress update: 2024/07/12
 
 ### Bug fixes
 
