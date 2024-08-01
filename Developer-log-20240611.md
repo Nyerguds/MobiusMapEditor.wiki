@@ -13,9 +13,9 @@ But others, like "House Discovered", "Units Destroyed", and "All Destroyed", all
 So yea, I ended up adding an extra check in the RA triggers checking to warn about these if no House is filled in.
 
 Some other oddities also showed up in this testing:
-* A "Leaves Map" event without the House set, simply triggers immediately from the start of the mission
-* The "Thieved By" Event doesn't work correctly, and never fires at all.
-* The "All Fakes Destroyed" Event doesn't work correctly, and always fires immediately on mission start.
+* A "Leaves Map" event, without the House set, simply triggers immediately from the start of the mission
+* The "Thieved By" event doesn't work correctly, and never fires at all.
+* The "All Fakes Destroyed" event doesn't work correctly, and always fires immediately on mission start.
 
 Oh, and, during my testing, I noticed the "Build Aircraft" trigger never worked, while the ones for buildings, units and infantry worked fine. However, some deeper investigation made me realise that the error in was _in the editor,_ not in the game... which led me down yet _another_ rabbit hole:
 
